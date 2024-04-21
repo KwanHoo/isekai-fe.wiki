@@ -1,4 +1,3 @@
-Welcome to the isekai-fe wiki!
 # 이세계 쓱닷컴
 
 <p align="center">
